@@ -38,22 +38,22 @@ x install container
 
 ## 流行度
 
-- **Star**: 52,126 · **Fork**: 1,847 · **开放 issue**: 1,043 · **贡献者**: 127
+- **Star**: 52,164 · **Fork**: 1,847 · **开放 issue**: 1,043 · **贡献者**: 127
 
 ## 累计统计
 
-- **发布数**: 27 · **已合并 PR**: 831 · **开放 PR**: 262 · **已关闭 issue**: 641 · **开放 issue**: 402 · **提交数**: 835
+- **发布数**: 27 · **已合并 PR**: 831 · **开放 PR**: 253 · **已关闭 issue**: 641 · **开放 issue**: 402 · **提交数**: 835
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 16 | 43 | 7 | 57 | 23 |
-| last60d | 2026-09-30 | 3 | 48 | 68 | 15 | 93 | 62 |
-| 90d | 2026-08-31 | 5 | 80 | 87 | 26 | 119 | 91 |
-| last180d | 2026-06-02 | 12 | 214 | 211 | 120 | 232 | 222 |
-| 360d | 2025-12-04 | 20 | 506 | 252 | 304 | 303 | 514 |
-| last720d | 2024-12-09 | 27 | 831 | 262 | 641 | 402 | 835 |
+| 30d | 2026-10-31 | 1 | 16 | 47 | 7 | 57 | 10 |
+| last60d | 2026-10-01 | 3 | 48 | 68 | 15 | 88 | 52 |
+| 90d | 2026-09-01 | 5 | 79 | 86 | 25 | 118 | 86 |
+| last180d | 2026-06-03 | 12 | 210 | 203 | 117 | 232 | 199 |
+| 360d | 2025-12-05 | 20 | 505 | 243 | 303 | 301 | 505 |
+| last720d | 2024-12-10 | 27 | 831 | 253 | 641 | 402 | 835 |
 
 ## Release 资产
 
@@ -62,6 +62,15 @@ x install container
 | [container-1.7.1-installer-signed.pkg](https://github.com/apple/container/releases/download/1.7.1/container-1.7.1-installer-signed.pkg) | 161.8 MiB | `other` |
 | [container-dSYM.zip](https://github.com/apple/container/releases/download/1.7.1/container-dSYM.zip) | 257.6 MiB | `other` |
 | [container-installer-unsigned.pkg](https://github.com/apple/container/releases/download/1.7.1/container-installer-unsigned.pkg) | 159.5 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/container) 上共有 **6** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.7.1` | ✅ latest |
+| Nix unstable | `1.5.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -72,4 +81,4 @@ container 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:59:58Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:25:42Z._
