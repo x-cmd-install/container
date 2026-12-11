@@ -14,11 +14,11 @@ x install container
 
 ## Code insight
 
-Total: **73,203** lines of code across **574** files in the top 5 languages.
+Total: **73,850** lines of code across **579** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Swift | 71,725 | 20,861 | 12,084 | 549 |
+| Swift | 72,372 | 20,974 | 12,175 | 554 |
 | Sh | 584 | 203 | 116 | 10 |
 | Makefile | 563 | 127 | 82 | 3 |
 | Yaml | 126 | 9 | 0 | 1 |
@@ -38,22 +38,22 @@ Total: **73,203** lines of code across **574** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 52,298 · **Forks**: 1,860 · **Open issues**: 1,064 · **Contributors**: 130
+- **Stars**: 52,303 · **Forks**: 1,860 · **Open issues**: 1,065 · **Contributors**: 131
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 847 · **Open PRs**: 260 · **Closed issues**: 655 · **Open issues**: 409 · **Commits**: 853
+- **Releases**: 27 · **Merged PRs**: 850 · **Open PRs**: 258 · **Closed issues**: 656 · **Open issues**: 409 · **Commits**: 856
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 16 | 50 | 11 | 52 | 19 |
-| last60d | 2026-10-11 | 3 | 56 | 67 | 21 | 88 | 61 |
-| 90d | 2026-09-11 | 4 | 82 | 91 | 30 | 120 | 94 |
-| last180d | 2026-06-13 | 11 | 207 | 198 | 113 | 223 | 212 |
-| 360d | 2025-12-15 | 19 | 511 | 250 | 312 | 305 | 512 |
-| last720d | 2024-12-20 | 27 | 847 | 260 | 655 | 409 | 853 |
+| 30d | 2026-11-11 | 0 | 17 | 49 | 10 | 51 | 22 |
+| last60d | 2026-10-12 | 3 | 56 | 65 | 21 | 87 | 64 |
+| 90d | 2026-09-12 | 4 | 84 | 88 | 31 | 117 | 97 |
+| last180d | 2026-06-14 | 11 | 209 | 191 | 112 | 220 | 215 |
+| 360d | 2025-12-16 | 19 | 510 | 247 | 311 | 305 | 515 |
+| last720d | 2024-12-21 | 27 | 850 | 258 | 656 | 409 | 856 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for container lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:36:45Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:46:40Z._
