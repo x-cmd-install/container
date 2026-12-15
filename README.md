@@ -14,12 +14,12 @@ x install container
 
 ## Code insight
 
-Total: **74,025** lines of code across **580** files in the top 5 languages.
+Total: **74,117** lines of code across **580** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Swift | 72,372 | 20,974 | 12,175 | 554 |
-| Sh | 747 | 218 | 132 | 11 |
+| Swift | 72,462 | 20,986 | 12,198 | 554 |
+| Sh | 749 | 219 | 131 | 11 |
 | Makefile | 575 | 150 | 89 | 3 |
 | Yaml | 126 | 9 | 0 | 1 |
 | Toml | 96 | 0 | 18 | 11 |
@@ -33,27 +33,27 @@ Total: **74,025** lines of code across **580** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.7.1` (2026-11-06)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-15
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 52,338 · **Forks**: 1,836 · **Open issues**: 1,067 · **Contributors**: 132
+- **Stars**: 52,362 · **Forks**: 1,821 · **Open issues**: 1,068 · **Contributors**: 132
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 853 · **Open PRs**: 264 · **Closed issues**: 657 · **Open issues**: 410 · **Commits**: 857
+- **Releases**: 27 · **Merged PRs**: 858 · **Open PRs**: 265 · **Closed issues**: 657 · **Open issues**: 411 · **Commits**: 862
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 18 | 44 | 9 | 39 | 22 |
-| last60d | 2026-10-15 | 3 | 51 | 69 | 21 | 84 | 56 |
-| 90d | 2026-09-15 | 4 | 82 | 93 | 32 | 113 | 96 |
-| last180d | 2026-06-17 | 11 | 206 | 193 | 112 | 218 | 210 |
-| 360d | 2025-12-19 | 19 | 508 | 253 | 310 | 305 | 513 |
-| last720d | 2024-12-24 | 27 | 851 | 264 | 657 | 410 | 857 |
+| 30d | 2026-11-15 | 0 | 23 | 45 | 9 | 40 | 27 |
+| last60d | 2026-10-16 | 3 | 54 | 70 | 18 | 81 | 61 |
+| 90d | 2026-09-16 | 4 | 87 | 93 | 31 | 112 | 101 |
+| last180d | 2026-06-18 | 11 | 210 | 194 | 110 | 218 | 215 |
+| 360d | 2025-12-20 | 19 | 514 | 254 | 310 | 306 | 520 |
+| last720d | 2024-12-25 | 27 | 858 | 265 | 657 | 411 | 862 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for container lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:18:21Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:42:26Z._
