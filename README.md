@@ -32,36 +32,36 @@ Total: **74,117** lines of code across **580** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.7.1` (2026-11-06)
+- **Latest**: `1.8.0` (2026-12-15)
 - **Last commit**: 2026-12-15
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 52,362 · **Forks**: 1,821 · **Open issues**: 1,068 · **Contributors**: 132
+- **Stars**: 52,396 · **Forks**: 1,822 · **Open issues**: 1,069 · **Contributors**: 133
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 858 · **Open PRs**: 265 · **Closed issues**: 657 · **Open issues**: 411 · **Commits**: 862
+- **Releases**: 28 · **Merged PRs**: 859 · **Open PRs**: 264 · **Closed issues**: 657 · **Open issues**: 412 · **Commits**: 863
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 23 | 45 | 9 | 40 | 27 |
-| last60d | 2026-10-16 | 3 | 54 | 70 | 18 | 81 | 61 |
-| 90d | 2026-09-16 | 4 | 87 | 93 | 31 | 112 | 101 |
-| last180d | 2026-06-18 | 11 | 210 | 194 | 110 | 218 | 215 |
-| 360d | 2025-12-20 | 19 | 514 | 254 | 310 | 306 | 520 |
-| last720d | 2024-12-25 | 27 | 858 | 265 | 657 | 411 | 862 |
+| 30d | 2026-11-16 | 1 | 24 | 44 | 9 | 40 | 28 |
+| last60d | 2026-10-17 | 4 | 54 | 69 | 17 | 80 | 62 |
+| 90d | 2026-09-17 | 5 | 88 | 92 | 31 | 113 | 102 |
+| last180d | 2026-06-19 | 12 | 210 | 193 | 108 | 216 | 216 |
+| 360d | 2025-12-21 | 20 | 514 | 253 | 309 | 307 | 521 |
+| last720d | 2024-12-26 | 28 | 859 | 264 | 657 | 412 | 863 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [container-1.7.1-installer-signed.pkg](https://github.com/apple/container/releases/download/1.7.1/container-1.7.1-installer-signed.pkg) | 161.8 MiB | `other` |
-| [container-dSYM.zip](https://github.com/apple/container/releases/download/1.7.1/container-dSYM.zip) | 257.6 MiB | `other` |
-| [container-installer-unsigned.pkg](https://github.com/apple/container/releases/download/1.7.1/container-installer-unsigned.pkg) | 159.5 MiB | `other` |
+| [container-1.8.0-installer-signed.pkg](https://github.com/apple/container/releases/download/1.8.0/container-1.8.0-installer-signed.pkg) | 162.8 MiB | `other` |
+| [container-dSYM.zip](https://github.com/apple/container/releases/download/1.8.0/container-dSYM.zip) | 259.2 MiB | `other` |
+| [container-installer-unsigned.pkg](https://github.com/apple/container/releases/download/1.8.0/container-installer-unsigned.pkg) | 160.4 MiB | `other` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for container lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:42:26Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:37:33Z._
