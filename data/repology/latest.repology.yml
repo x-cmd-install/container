@@ -1,7 +1,7 @@
 - repo: homebrew
   srcname: container
   visiblename: container
-  version: 1.7.1
+  version: 1.8.0
   origversion: null
   status: newest
   summary: Create and run Linux containers using lightweight virtual machines
@@ -18,7 +18,7 @@
   visiblename: container
   version: 1.7.1
   origversion: null
-  status: newest
+  status: outdated
   summary: A tool to create and run Linux containers on your Mac
   maintainers:
     - i0ntempest@macports
@@ -47,6 +47,18 @@
   summary: Create and run Linux containers using lightweight virtual machines on a Mac
   maintainers:
     - xiaoxiangmoe@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: container
+  visiblename: container
+  version: 1.5.0
+  origversion: null
+  status: outdated
+  summary: Create and run Linux containers using lightweight virtual machines on a Mac
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+    - nixpkgs@brightone.cloud
   licenses:
     - Apache-2.0
 - repo: nix_unstable
