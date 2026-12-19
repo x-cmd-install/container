@@ -14,11 +14,11 @@ x install container
 
 ## 代码洞察
 
-合计: **74,254** 行代码（覆盖前 5 种语言、共 **580** 个文件）。
+合计: **74,462** 行代码（覆盖前 5 种语言、共 **582** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Swift | 72,599 | 21,034 | 12,221 | 554 |
+| Swift | 72,807 | 21,090 | 12,257 | 556 |
 | Sh | 749 | 219 | 131 | 11 |
 | Makefile | 575 | 150 | 89 | 3 |
 | Yaml | 126 | 9 | 0 | 1 |
@@ -38,22 +38,22 @@ x install container
 
 ## 流行度
 
-- **Star**: 52,425 · **Fork**: 1,819 · **开放 issue**: 1,070 · **贡献者**: 133
+- **Star**: 52,440 · **Fork**: 1,817 · **开放 issue**: 1,072 · **贡献者**: 133
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 861 · **开放 PR**: 267 · **已关闭 issue**: 657 · **开放 issue**: 413 · **提交数**: 865
+- **发布数**: 28 · **已合并 PR**: 863 · **开放 PR**: 267 · **已关闭 issue**: 659 · **开放 issue**: 413 · **提交数**: 867
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 26 | 44 | 8 | 34 | 30 |
-| last60d | 2026-10-19 | 4 | 52 | 72 | 17 | 81 | 64 |
-| 90d | 2026-09-19 | 5 | 87 | 95 | 29 | 112 | 104 |
-| last180d | 2026-06-21 | 12 | 206 | 190 | 104 | 216 | 218 |
-| 360d | 2025-12-23 | 20 | 509 | 256 | 307 | 307 | 523 |
-| last720d | 2024-12-28 | 28 | 861 | 267 | 657 | 413 | 865 |
+| 30d | 2026-11-19 | 1 | 27 | 41 | 9 | 34 | 32 |
+| last60d | 2026-10-20 | 4 | 52 | 72 | 17 | 79 | 66 |
+| 90d | 2026-09-20 | 5 | 88 | 96 | 30 | 113 | 106 |
+| last180d | 2026-06-22 | 12 | 204 | 189 | 106 | 216 | 220 |
+| 360d | 2025-12-24 | 20 | 511 | 255 | 307 | 306 | 525 |
+| last720d | 2024-12-29 | 28 | 863 | 267 | 659 | 413 | 867 |
 
 ## Release 资产
 
@@ -62,15 +62,6 @@ x install container
 | [container-1.8.0-installer-signed.pkg](https://github.com/apple/container/releases/download/1.8.0/container-1.8.0-installer-signed.pkg) | 162.8 MiB | `other` |
 | [container-dSYM.zip](https://github.com/apple/container/releases/download/1.8.0/container-dSYM.zip) | 259.2 MiB | `other` |
 | [container-installer-unsigned.pkg](https://github.com/apple/container/releases/download/1.8.0/container-installer-unsigned.pkg) | 160.4 MiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/container) 上共有 **7** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.8.0` | ✅ latest |
-| Nix unstable | `1.5.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -81,4 +72,4 @@ container 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:43:23Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T05:42:49Z._
