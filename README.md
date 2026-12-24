@@ -14,11 +14,11 @@ x install container
 
 ## Code insight
 
-Total: **75,081** lines of code across **587** files in the top 5 languages.
+Total: **75,147** lines of code across **587** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Swift | 73,426 | 21,199 | 12,356 | 561 |
+| Swift | 73,492 | 21,197 | 12,368 | 561 |
 | Sh | 749 | 219 | 131 | 11 |
 | Makefile | 575 | 150 | 89 | 3 |
 | Yaml | 126 | 9 | 0 | 1 |
@@ -33,27 +33,27 @@ Total: **75,081** lines of code across **587** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.8.0` (2026-12-15)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 52,763 · **Forks**: 1,823 · **Open issues**: 1,078 · **Contributors**: 150
+- **Stars**: 52,779 · **Forks**: 1,817 · **Open issues**: 1,078 · **Contributors**: 151
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 891 · **Open PRs**: 231 · **Closed issues**: 680 · **Open issues**: 398 · **Commits**: 895
+- **Releases**: 28 · **Merged PRs**: 893 · **Open PRs**: 228 · **Closed issues**: 681 · **Open issues**: 397 · **Commits**: 897
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 39 | 33 | 12 | 30 | 60 |
-| last60d | 2026-10-24 | 2 | 69 | 61 | 24 | 77 | 85 |
-| 90d | 2026-09-24 | 5 | 106 | 74 | 39 | 108 | 128 |
-| last180d | 2026-06-26 | 12 | 221 | 148 | 114 | 199 | 230 |
-| 360d | 2025-12-28 | 20 | 538 | 216 | 325 | 292 | 553 |
-| last720d | 2025-01-02 | 28 | 891 | 231 | 680 | 398 | 895 |
+| 30d | 2026-11-24 | 1 | 40 | 29 | 12 | 29 | 62 |
+| last60d | 2026-10-25 | 2 | 70 | 60 | 23 | 77 | 87 |
+| 90d | 2026-09-25 | 5 | 108 | 71 | 40 | 107 | 130 |
+| last180d | 2026-06-27 | 12 | 219 | 141 | 114 | 197 | 232 |
+| 360d | 2025-12-29 | 20 | 539 | 213 | 326 | 291 | 555 |
+| last720d | 2025-01-03 | 28 | 893 | 228 | 681 | 397 | 897 |
 
 ## Release assets
 
@@ -62,15 +62,6 @@ Total: **75,081** lines of code across **587** files in the top 5 languages.
 | [container-1.8.0-installer-signed.pkg](https://github.com/apple/container/releases/download/1.8.0/container-1.8.0-installer-signed.pkg) | 162.8 MiB | `other` |
 | [container-dSYM.zip](https://github.com/apple/container/releases/download/1.8.0/container-dSYM.zip) | 259.2 MiB | `other` |
 | [container-installer-unsigned.pkg](https://github.com/apple/container/releases/download/1.8.0/container-installer-unsigned.pkg) | 160.4 MiB | `other` |
-
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/container). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.8.0` | ✅ latest |
-| Nix unstable | `1.5.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +72,4 @@ Install metadata for container lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:52:52Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:36:12Z._
