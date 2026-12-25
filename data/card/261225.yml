@@ -1,0 +1,159 @@
+about:
+  description: "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. "
+  license: Apache-2.0
+  homepage: https://apple.github.io/container/documentation/
+  head: bdd226e
+  archived: false
+  latestVersion: "1.8.0"
+  latestRelease: "1.8.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T06:40:27Z
+timeline:
+  created: 2025-05-30
+  lastCommit: 2026-12-23
+  lastVersion: 2026-12-15
+  lastRelease: 2026-12-15
+  lastPrerelease: 
+popularity:
+  star: 52797
+  watcher: 185
+  fork: 1821
+  release: 28
+  contributor: 151
+  pullRequest: 1402
+  issue: 1079
+language:
+  Swift: 4454681
+  Makefile: 39574
+  Shell: 36272
+  C: 4088
+  Dockerfile: 1276
+totalBytes: 4535891
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 1
+    mergedPR: 39
+    openPR: 30
+    closedIssue: 11
+    openIssue: 28
+    commit: 62
+  last60d:
+    since: 2026-10-26
+    release: 2
+    mergedPR: 70
+    openPR: 61
+    closedIssue: 23
+    openIssue: 78
+    commit: 87
+  last90d:
+    since: 2026-09-26
+    release: 5
+    mergedPR: 108
+    openPR: 72
+    closedIssue: 40
+    openIssue: 108
+    commit: 130
+  last180d:
+    since: 2026-06-28
+    release: 12
+    mergedPR: 216
+    openPR: 140
+    closedIssue: 114
+    openIssue: 198
+    commit: 232
+  last360d:
+    since: 2025-12-30
+    release: 20
+    mergedPR: 539
+    openPR: 214
+    closedIssue: 325
+    openIssue: 291
+    commit: 555
+  last720d:
+    since: 2025-01-04
+    release: 28
+    mergedPR: 893
+    openPR: 229
+    closedIssue: 681
+    openIssue: 398
+    commit: 897
+total:
+  release: 28
+  mergedPR: 893
+  openPR: 229
+  closedIssue: 681
+  openIssue: 398
+  commit: 897
+---
+path: /home/runner/.x-repo/github.com/apple/container
+collectedAt: 2026-12-25T06:40:29Z
+loc:
+  Swift:
+    code: 73492
+    comments: 21197
+    blanks: 12368
+    files: 561
+  Sh:
+    code: 749
+    comments: 219
+    blanks: 131
+    files: 11
+  Makefile:
+    code: 575
+    comments: 150
+    blanks: 89
+    files: 3
+  Yaml:
+    code: 126
+    comments: 9
+    blanks: 0
+    files: 1
+  Toml:
+    code: 96
+    comments: 0
+    blanks: 18
+    files: 11
+  Bash:
+    code: 39
+    comments: 16
+    blanks: 6
+    files: 1
+  Dockerfile:
+    code: 35
+    comments: 18
+    blanks: 8
+    files: 2
+  CHeader:
+    code: 19
+    comments: 30
+    blanks: 10
+    files: 2
+  C:
+    code: 13
+    comments: 31
+    blanks: 6
+    files: 2
+  Svg:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 3102
+    blanks: 1576
+    files: 27
+  Text:
+    code: 0
+    comments: 12
+    blanks: 4
+    files: 2
+total:
+  code: 75691
+  comments: 24887
+  blanks: 14291
+  files: 624
+---
+
+---
