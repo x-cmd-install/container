@@ -38,7 +38,7 @@ x install container
 
 ## 流行度
 
-- **Star**: 52,856 · **Fork**: 1,829 · **开放 issue**: 1,086 · **贡献者**: 151
+- **Star**: 52,866 · **Fork**: 1,833 · **开放 issue**: 1,086 · **贡献者**: 151
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install container
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 35 | 36 | 9 | 30 | 55 |
-| last60d | 2026-11-01 | 2 | 64 | 71 | 23 | 82 | 80 |
-| 90d | 2026-10-02 | 4 | 100 | 80 | 34 | 109 | 119 |
-| last180d | 2026-07-04 | 12 | 207 | 146 | 111 | 200 | 220 |
-| 360d | 2026-01-05 | 20 | 527 | 224 | 320 | 297 | 532 |
-| last720d | 2025-01-10 | 28 | 893 | 239 | 681 | 405 | 897 |
+| 30d | 2026-12-02 | 1 | 32 | 36 | 9 | 29 | 55 |
+| last60d | 2026-11-02 | 2 | 62 | 71 | 22 | 80 | 80 |
+| 90d | 2026-10-03 | 4 | 100 | 80 | 34 | 107 | 119 |
+| last180d | 2026-07-05 | 12 | 206 | 140 | 110 | 199 | 220 |
+| 360d | 2026-01-06 | 20 | 527 | 224 | 319 | 297 | 532 |
+| last720d | 2025-01-11 | 28 | 893 | 239 | 681 | 405 | 897 |
 
 ## Release 资产
 
@@ -62,6 +62,15 @@ x install container
 | [container-1.8.0-installer-signed.pkg](https://github.com/apple/container/releases/download/1.8.0/container-1.8.0-installer-signed.pkg) | 162.8 MiB | `other` |
 | [container-dSYM.zip](https://github.com/apple/container/releases/download/1.8.0/container-dSYM.zip) | 259.2 MiB | `other` |
 | [container-installer-unsigned.pkg](https://github.com/apple/container/releases/download/1.8.0/container-installer-unsigned.pkg) | 160.4 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/container) 上共有 **7** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.8.0` | ✅ latest |
+| Nix unstable | `1.5.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -72,4 +81,4 @@ container 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:01:20Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:25:47Z._
