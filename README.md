@@ -38,22 +38,22 @@ Total: **75,147** lines of code across **587** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 52,866 · **Forks**: 1,833 · **Open issues**: 1,086 · **Contributors**: 151
+- **Stars**: 52,876 · **Forks**: 1,835 · **Open issues**: 1,087 · **Contributors**: 151
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 893 · **Open PRs**: 239 · **Closed issues**: 681 · **Open issues**: 405 · **Commits**: 897
+- **Releases**: 28 · **Merged PRs**: 893 · **Open PRs**: 240 · **Closed issues**: 681 · **Open issues**: 406 · **Commits**: 897
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 32 | 36 | 9 | 29 | 55 |
-| last60d | 2026-11-02 | 2 | 62 | 71 | 22 | 80 | 80 |
-| 90d | 2026-10-03 | 4 | 100 | 80 | 34 | 107 | 119 |
-| last180d | 2026-07-05 | 12 | 206 | 140 | 110 | 199 | 220 |
-| 360d | 2026-01-06 | 20 | 527 | 224 | 319 | 297 | 532 |
-| last720d | 2025-01-11 | 28 | 893 | 239 | 681 | 405 | 897 |
+| 30d | 2026-12-03 | 1 | 31 | 35 | 8 | 29 | 55 |
+| last60d | 2026-11-03 | 2 | 60 | 72 | 21 | 80 | 80 |
+| 90d | 2026-10-04 | 4 | 100 | 80 | 34 | 104 | 119 |
+| last180d | 2026-07-06 | 12 | 206 | 141 | 110 | 198 | 220 |
+| 360d | 2026-01-07 | 20 | 525 | 225 | 319 | 298 | 532 |
+| last720d | 2025-01-12 | 28 | 893 | 240 | 681 | 406 | 897 |
 
 ## Release assets
 
@@ -62,15 +62,6 @@ Total: **75,147** lines of code across **587** files in the top 5 languages.
 | [container-1.8.0-installer-signed.pkg](https://github.com/apple/container/releases/download/1.8.0/container-1.8.0-installer-signed.pkg) | 162.8 MiB | `other` |
 | [container-dSYM.zip](https://github.com/apple/container/releases/download/1.8.0/container-dSYM.zip) | 259.2 MiB | `other` |
 | [container-installer-unsigned.pkg](https://github.com/apple/container/releases/download/1.8.0/container-installer-unsigned.pkg) | 160.4 MiB | `other` |
-
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/container). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.8.0` | ✅ latest |
-| Nix unstable | `1.5.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +72,4 @@ Install metadata for container lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:25:46Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:54:35Z._
